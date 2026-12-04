@@ -27,6 +27,23 @@ Otimizador para Windows 10 e 11. Mostra o que está pesando no PC, explica cada 
 - Se o Windows cair duas vezes depois de um lote de ajustes, o lote é desfeito sozinho na abertura seguinte.
 - Só usa APIs documentadas do Windows: sem injeção em processos, sem hooks e sem driver próprio, o que é importante para jogos com anticheat de kernel.
 
+## Instalação automática (PowerShell)
+
+Abra o PowerShell e cole o bloco abaixo. Ele baixa a versão mais nova da Release do GitHub, confere a assinatura do arquivo (SHA-256) e instala sem perguntas. O Windows vai pedir a permissão de administrador uma vez.
+
+```powershell
+$r = Invoke-RestMethod 'https://api.github.com/repos/rpg12e3-ctrl/pulsopc/releases/latest' -Headers @{ 'User-Agent' = 'PulsoPC' }
+$a = $r.assets | Where-Object { $_.name -like '*Setup*.exe' } | Select-Object -First 1
+$f = Join-Path $env:TEMP $a.name
+Invoke-WebRequest $a.browser_download_url -OutFile $f
+$h = (Get-FileHash $f -Algorithm SHA256).Hash
+if ($a.digest -and "sha256:$h" -ne $a.digest) { throw 'O arquivo baixado não confere com o publicado. Nada foi instalado.' }
+Start-Process $f -ArgumentList '--silent' -Verb RunAs -Wait
+Write-Host 'PulsoPC instalado. Abra pelo menu Iniciar.'
+```
+
+Esse comando só funciona depois que a Release estiver publicada no GitHub. Para instalar manualmente, baixe o `PulsoPC-Setup-<versão>.exe` na página de Releases e execute.
+
 ## Requisitos
 
 - Windows 10 ou 11, 64 bits.
