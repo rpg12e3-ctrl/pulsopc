@@ -1,0 +1,270 @@
+{
+ "version": 1,
+ "values": [
+  {
+   "name": "score band excellent minimum",
+   "group": "dashboard",
+   "value": 92,
+   "unit": "points",
+   "source": "scoreBands-*.js function u (embedded UI asset)"
+  },
+  {
+   "name": "score band good minimum",
+   "group": "dashboard",
+   "value": 80,
+   "unit": "points",
+   "source": "scoreBands-*.js function u (embedded UI asset)"
+  },
+  {
+   "name": "score band attention minimum",
+   "group": "dashboard",
+   "value": 55,
+   "unit": "points",
+   "source": "scoreBands-*.js function u (embedded UI asset)"
+  },
+  {
+   "name": "score share from applied tweaks",
+   "group": "dashboard",
+   "value": 75,
+   "unit": "%",
+   "estimated": true
+  },
+  {
+   "name": "score share from live health",
+   "group": "dashboard",
+   "value": 25,
+   "unit": "%",
+   "estimated": true
+  },
+  {
+   "name": "tweak weight low risk",
+   "group": "dashboard",
+   "value": 3,
+   "estimated": true
+  },
+  {
+   "name": "tweak weight medium risk",
+   "group": "dashboard",
+   "value": 2,
+   "estimated": true
+  },
+  {
+   "name": "tweak weight high risk",
+   "group": "dashboard",
+   "value": 1,
+   "estimated": true
+  },
+  {
+   "name": "tweak categories",
+   "group": "tweaks",
+   "value": 12,
+   "source": "tweaks.category translations (embedded UI asset)"
+  },
+  {
+   "name": "tweaks in original",
+   "group": "tweaks",
+   "value": 159,
+   "source": "tweaks.items translations (embedded UI asset)"
+  },
+  {
+   "name": "tweaks implemented",
+   "group": "tweaks",
+   "value": 162,
+   "source": "app catalog"
+  },
+  {
+   "name": "games task GPU Priority",
+   "group": "tweaks",
+   "value": 8,
+   "source": "string table SystemProfile\\Tasks\\Games"
+  },
+  {
+   "name": "games task Priority",
+   "group": "tweaks",
+   "value": 6,
+   "source": "string table SystemProfile\\Tasks\\Games"
+  },
+  {
+   "name": "games task Scheduling Category",
+   "group": "tweaks",
+   "value": "High",
+   "source": "string table SystemProfile\\Tasks\\Games"
+  },
+  {
+   "name": "games task SFIO Priority",
+   "group": "tweaks",
+   "value": "High",
+   "source": "string table SystemProfile\\Tasks\\Games"
+  },
+  {
+   "name": "SystemResponsiveness",
+   "group": "tweaks",
+   "value": 10,
+   "estimated": true
+  },
+  {
+   "name": "TdrDelay",
+   "group": "tweaks",
+   "value": 10,
+   "unit": "s",
+   "estimated": true
+  },
+  {
+   "name": "GPU MSISupported",
+   "group": "tweaks",
+   "value": 1,
+   "source": "embedded PowerShell script near 0x140edd58a"
+  },
+  {
+   "name": "quick optimize stages",
+   "group": "quick optimize",
+   "value": 8,
+   "source": "quick.stage translations"
+  },
+  {
+   "name": "quick optimize applies only low risk",
+   "group": "quick optimize",
+   "value": true,
+   "source": "quick.skip.risk translation"
+  },
+  {
+   "name": "quick optimize power plan",
+   "group": "quick optimize",
+   "value": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+   "source": "string 0x140b0de99"
+  },
+  {
+   "name": "quick optimize memory release minimum RAM use",
+   "group": "quick optimize",
+   "value": 60,
+   "unit": "%",
+   "estimated": true
+  },
+  {
+   "name": "auto memory release threshold",
+   "group": "memory",
+   "value": 85,
+   "unit": "%",
+   "estimated": true
+  },
+  {
+   "name": "auto memory release minimum interval",
+   "group": "memory",
+   "value": 300,
+   "unit": "s",
+   "estimated": true
+  },
+  {
+   "name": "DNS providers",
+   "group": "network",
+   "value": 21,
+   "source": "provider table 0x140ee0980"
+  },
+  {
+   "name": "DNS benchmark tries per provider",
+   "group": "network",
+   "value": 3,
+   "estimated": true
+  },
+  {
+   "name": "ultimate performance plan GUID",
+   "group": "power",
+   "value": "e9a42b02-d5df-448d-aa00-03f14749eb61",
+   "source": "string 0x140ec517b"
+  },
+  {
+   "name": "game GPU preference",
+   "group": "game boost",
+   "value": "GpuPreference=2;",
+   "source": "string table DirectX\\UserGpuPreferences"
+  },
+  {
+   "name": "game boost CPU priority",
+   "group": "game boost",
+   "value": "High",
+   "estimated": true
+  },
+  {
+   "name": "license or subscription required",
+   "group": "access",
+   "value": false,
+   "source": "design choice: every feature unlocked"
+  },
+  {
+   "name": "quick optimize low RAM limit",
+   "group": "quick optimize",
+   "value": 8,
+   "unit": "GiB",
+   "source": "function 0x14021cf57 (total RAM >> 33 == 0)"
+  },
+  {
+   "name": "quick optimize hdd-sensitive tweaks",
+   "group": "quick optimize",
+   "value": "disable-prefetch, disable-sysmain, disable-ntfs-lastaccess",
+   "source": "function 0x14021cf57 + id table 0x140ec4aa8 (mapping inferred)"
+  },
+  {
+   "name": "quick optimize low-ram-sensitive tweaks",
+   "group": "quick optimize",
+   "value": "disable-paging-executive",
+   "source": "function 0x14021cf57 + id table 0x140ec4aa8 (mapping inferred)"
+  },
+  {
+   "name": "memory release step 1",
+   "group": "memory",
+   "value": "OpenProcess(0x500) + EmptyWorkingSet on every process",
+   "source": "function 0x14026ae58"
+  },
+  {
+   "name": "memory measure",
+   "group": "memory",
+   "value": "total - available",
+   "source": "function 0x14026acba"
+  },
+  {
+   "name": "memory purge commands in order",
+   "group": "memory",
+   "value": "100, 3, 5, 4",
+   "source": "function 0x14026af9a, data 0x140a8f080"
+  },
+  {
+   "name": "system file cache code",
+   "group": "memory",
+   "value": 100,
+   "source": "function 0x14026af9a"
+  },
+  {
+   "name": "memory purge NtSetSystemInformation class",
+   "group": "memory",
+   "value": 80,
+   "source": "function 0x14026af9a script"
+  },
+  {
+   "name": "wait after purge before measuring",
+   "group": "memory",
+   "value": 300,
+   "unit": "ms",
+   "source": "function 0x1402358a0"
+  },
+  {
+   "name": "elevated purge timeout",
+   "group": "memory",
+   "value": 10,
+   "unit": "s",
+   "source": "function 0x14026af9a"
+  },
+  {
+   "name": "elevated purge poll interval",
+   "group": "memory",
+   "value": 100,
+   "unit": "ms",
+   "source": "function 0x14026af9a"
+  },
+  {
+   "name": "original tweaks covered",
+   "group": "tweaks",
+   "value": 158,
+   "source": "tweaks.items translations vs app catalog (gpu-interrupt-affinity left out)"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+PulsoPC — Otimizador para Windows
+=================================
+
+Todos os recursos liberados: sem plano pago, sem conta e sem limites.
+
+COMO INSTALAR
+- Rode PulsoPC-Setup.exe, confirme a pergunta do Windows (administrador) e clique em "Instalar".
+  O app vai para C:\Program Files\PulsoPC, uma pasta que outros programas não conseguem alterar.
+  Se você tinha uma versão antiga (em AppData), ela é removida; seu histórico continua.
+- Na primeira vez que abrir, o PulsoPC pede o modo administrador uma única vez:
+  sem ele, os ajustes do sistema ficam bloqueados.
+
+SE O WINDOWS MOSTRAR "O Windows protegeu o computador"
+O PulsoPC ainda não tem assinatura digital paga, então o SmartScreen avisa.
+Clique em "Mais informações" e depois em "Executar assim mesmo".
+
+SEGURANÇA
+- Antes da primeira mudança de cada dia (e sempre antes de "Otimizar tudo") o app cria
+  sozinho um ponto de restauração do Windows.
+- Cada ajuste guarda o valor que havia antes: desligue o interruptor ou use
+  Configurações > Histórico > "Desfazer tudo".
+- Limpeza e Debloat não têm volta: antes de apagar, o app mostra a lista do que será
+  apagado ou removido e oferece "Simular primeiro", que não apaga nada.
+- Ajustes de "Risco médio" ou "Risco alto" nunca são ligados sozinhos: ligar um deles
+  pede confirmação, e "Aplicar os seguros" pula esses e os que não combinam com o seu PC.
+- Se o ponto de restauração não puder ser criado, nada é alterado.
+- Arquivos temporários só são apagados se tiverem mais de 24 horas.
+
+NOVIDADES DA 1.4
+- Rede: teste de ping, jitter e bufferbloat (nota de A a F), sinal do Wi-Fi, apps com conexões
+  abertas, reset de rede (administrador) e prioridade de rede (QoS) para um jogo, com aviso.
+- Hardware: temperaturas (zona térmica e placa de vídeo NVIDIA), saúde dos discos (SMART),
+  desgaste da bateria e drivers de fabricante com mais de 3 anos.
+- Atualizações: instala Visual C++, DirectX e .NET que faltam para jogos, o driver da placa de
+  vídeo pela fonte oficial e uma lista curta de apps úteis (sempre com ponto de restauração antes).
+- Configurações: exportar/importar a configuração, cópia no OneDrive, diagnóstico anonimizado
+  (fica só no PC) e resumo da semana.
+- Modo seguro automático: se o Windows cair 2 vezes depois de um lote de ajustes, o lote é
+  desfeito sozinho na abertura seguinte.
+- O Histórico guarda os últimos 90 dias.
+- Bandeja: menu com Game Boost, perfil, liberar memória e limpar temporários.
+- Visual: tema escuro limpo por padrão (efeitos desligados), tamanho do texto ajustável e botões
+  de lista mais discretos.
+
+NOVIDADES DA 1.3
+- Catálogo revisado: saíram 16 ajustes que não ajudam mais no Windows 10/11 atual (os que você
+  tinha ligado aparecem em "Ajustes que não ajudam mais", com botão para desfazer). Entraram
+  VBS (com aviso forte), arquivo de paginação automático, OneDrive e Xbox Game Bar.
+- Cada ajuste tem "Saiba mais": por que funciona e exatamente o que muda no registro/serviços.
+- Memória: a liberação agora esvazia a lista em espera do Windows (cache), só quando a memória
+  livre está baixa. Avisos de vazamento e de RAM sempre alta.
+- Game Boost 2.0: pausa Windows Update e indexação, plano de energia rápido na tomada, timer de
+  1 ms, abaixa apps em segundo plano e fecha os da sua lista (Discord, OBS e Spotify nunca).
+  Tudo volta ao fechar o jogo, com resumo e diagnóstico do gargalo no Histórico.
+- Medição real (CPU, RAM, disco, DPC e boot) antes e depois do "Otimizar tudo".
+- Recomendações em ordem do que mais ajuda neste PC.
+- Inicialização: "Atrasar" abre o programa 1 minuto depois do Windows.
+- Limpeza: drivers antigos, Windows.old e limpeza semanal automática dos temporários.
+- Plano de energia "PulsoPC", reinício agendado, reaplicação automática quando o Windows Update
+  desfaz um ajuste, e explicação do motivo quando algo falha.
+- Notebook: troca sozinho para Jogos na tomada e Bateria fora dela.
+
+BANDEJA
+Fechar a janela deixa o PulsoPC perto do relógio (Game Boost e liberação automática de memória
+continuam; a liberação automática roda no máximo a cada 5 minutos, também durante jogos, porque
+só solta cache que ninguém está usando). Clique no ícone para abrir; botão direito > "Sair do PulsoPC" para fechar de vez.
+Abrir o app de novo só traz a janela existente para a frente.
+
+ATUALIZAÇÕES
+Quando esta versão foi montada com o endereço de atualizações, o app confere uma vez por dia
+se existe versão nova e oferece atualizar com um clique (Configurações > Bandeja e atualizações).
+Sem esse endereço, a busca automática fica desligada: instale a versão nova pelo PulsoPC-Setup.exe.
+
+REQUISITOS
+Windows 10 ou 11, 64 bits.
+
+Para desinstalar: Configurações do Windows > Aplicativos > PulsoPC > Desinstalar.
+O desinstalador oferece desfazer antes todos os ajustes (marcado por padrão), incluindo plano
+de energia e DNS. Os dados do app (histórico e cópias dos valores anteriores) ficam em
+%APPDATA%\PulsoPC; se algo não puder ser desfeito, eles são mantidos mesmo que você peça para apagar.

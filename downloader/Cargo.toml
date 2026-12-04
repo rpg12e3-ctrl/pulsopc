@@ -1,0 +1,30 @@
+[package]
+name = "pulso-baixador"
+version = "1.4.0"
+edition = "2021"
+description = "Baixador do PulsoPC: busca o instalador mais novo no GitHub e o executa"
+build = "build.rs"
+
+# Projeto separado: arquivo pequeno para mandar aos amigos. Não leva o app dentro;
+# baixa o instalador oficial da última versão publicada.
+[workspace]
+
+[[bin]]
+name = "pulso-baixador"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde_json = "1"
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Networking_WinInet", "Win32_Security_Cryptography", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[build-dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+winresource = "0.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

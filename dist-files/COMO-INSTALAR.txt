@@ -1,0 +1,19 @@
+PulsoPC - como instalar e desinstalar
+
+INSTALAR
+1. Dê dois cliques em PulsoPC-Setup-(versão).exe.
+2. Se aparecer "O Windows protegeu o computador":
+   clique em "Mais informações" e depois em "Executar assim mesmo".
+   (O aviso aparece porque o programa não tem assinatura paga; não é vírus.)
+3. Clique em "Sim" quando o Windows pedir permissão de administrador.
+4. Siga o instalador. No fim, o PulsoPC abre sozinho.
+
+Antes de mudar qualquer coisa no PC, o PulsoPC cria um ponto de restauração.
+
+DESINSTALAR
+1. Dê dois cliques em Desinstalar-PulsoPC.exe (o mesmo aviso do passo 2 pode aparecer).
+2. Deixe marcado "Desfazer os ajustes que o PulsoPC fez no Windows":
+   assim o PC volta como estava antes.
+3. Clique em "Desinstalar".
+
+Também dá para desinstalar por Configurações > Aplicativos > PulsoPC > Desinstalar.

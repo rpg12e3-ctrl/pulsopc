@@ -1,0 +1,28 @@
+[package]
+name = "pulso-setup"
+version = "1.4.0"
+edition = "2021"
+description = "Instalador do PulsoPC"
+build = "build.rs"
+
+# Projeto separado do app: o instalador embute o PulsoPC.exe já pronto (versão otimizada).
+[workspace]
+
+[[bin]]
+name = "pulso-setup"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+winreg = "0.55"
+
+[build-dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+winresource = "0.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

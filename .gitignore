@@ -1,0 +1,17 @@
+# Compilação e saídas locais (são gerados de novo pelo cargo e pelo montar-versao.ps1)
+target/
+dist/
+shots/
+
+# Certificados, chaves e variáveis de ambiente: nunca sobem para o repositório
+*.pfx
+*.p12
+*.key
+*.pem
+.env
+*.env
+
+# Estado e registros da máquina de quem usa
+state*.json
+*.log
+routing.log
